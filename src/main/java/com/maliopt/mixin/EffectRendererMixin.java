@@ -29,7 +29,7 @@ public class EffectRendererMixin {
     private void maliopt$skipBlockDestroyEffects(int x, int y, int z, int blockId, int meta, CallbackInfo ci) {
         try {
             MaliOptConfig.ensureLoaded();
-            if (MaliOptConfig.particleLimitEnabled && MaliOptConfig.disableBlockBreakParticles) {
+            if (MaliOptConfig.masterOptimizationEnabled && MaliOptConfig.particleLimitEnabled && MaliOptConfig.disableBlockBreakParticles) {
                 ci.cancel();
             }
         } catch (Throwable t) {
@@ -41,7 +41,7 @@ public class EffectRendererMixin {
     private void maliopt$skipBlockHitEffects(int x, int y, int z, int side, CallbackInfo ci) {
         try {
             MaliOptConfig.ensureLoaded();
-            if (MaliOptConfig.particleLimitEnabled && MaliOptConfig.disableBlockBreakParticles) {
+            if (MaliOptConfig.masterOptimizationEnabled && MaliOptConfig.particleLimitEnabled && MaliOptConfig.disableBlockBreakParticles) {
                 ci.cancel();
             }
         } catch (Throwable t) {
@@ -56,7 +56,7 @@ public class EffectRendererMixin {
                 return;
             }
             MaliOptConfig.ensureLoaded();
-            if (!MaliOptConfig.particleLimitEnabled) {
+            if (!MaliOptConfig.masterOptimizationEnabled || !MaliOptConfig.particleLimitEnabled) {
                 return;
             }
 

@@ -16,6 +16,10 @@ import java.util.Properties;
 public final class MaliOptConfig {
     public static final int[] ANIM_INTERVAL_VALUES = new int[]{1, 2, 3, 4, 5, 8, 10};
 
+    // Global / Advanced
+    public static boolean masterOptimizationEnabled = true;
+    public static boolean showFpsOverlay = false;
+
     // Module 1: Smart Animations
     public static boolean smartAnimationsEnabled = true;
     public static int animIntervalTicks = 3;
@@ -75,6 +79,9 @@ public final class MaliOptConfig {
     }
 
     public static void applyDefaults() {
+        masterOptimizationEnabled = true;
+        showFpsOverlay = false;
+
         smartAnimationsEnabled = true;
         animIntervalTicks = 3;
         animWater = true;
@@ -131,6 +138,9 @@ public final class MaliOptConfig {
             return;
         }
 
+        masterOptimizationEnabled = getBool(props, "masterOptimizationEnabled", masterOptimizationEnabled);
+        showFpsOverlay = getBool(props, "showFpsOverlay", showFpsOverlay);
+
         smartAnimationsEnabled = getBool(props, "smartAnimationsEnabled", smartAnimationsEnabled);
         animIntervalTicks = snapAnimInterval(getInt(props, "animIntervalTicks", animIntervalTicks));
         animWater = getBool(props, "animWater", animWater);
@@ -174,7 +184,11 @@ public final class MaliOptConfig {
             }
             try (BufferedWriter w = Files.newBufferedWriter(path, StandardCharsets.UTF_8)) {
                 w.write("# MaliOptBTW Configuration (Minecraft 1.6.4 + BTW CE 3.1.1 - Mali-G68/GL4ES)\n");
-                w.write("# Module 1: Smart Animations\n");
+                w.write("# Global & Advanced\n");
+                writeProp(w, "masterOptimizationEnabled", masterOptimizationEnabled);
+                writeProp(w, "showFpsOverlay", showFpsOverlay);
+
+                w.write("\n# Module 1: Smart Animations\n");
                 writeProp(w, "smartAnimationsEnabled", smartAnimationsEnabled);
                 writeProp(w, "animIntervalTicks", animIntervalTicks);
                 writeProp(w, "animWater", animWater);

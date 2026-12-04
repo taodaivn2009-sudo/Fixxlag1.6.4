@@ -30,7 +30,7 @@ public final class SmartAnimationController {
             return true;
         }
         MaliOptConfig.ensureLoaded();
-        if (!MaliOptConfig.smartAnimationsEnabled) {
+        if (!MaliOptConfig.masterOptimizationEnabled || !MaliOptConfig.smartAnimationsEnabled) {
             return true;
         }
 

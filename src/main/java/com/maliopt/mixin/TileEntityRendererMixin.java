@@ -34,6 +34,9 @@ public class TileEntityRendererMixin {
                 return;
             }
             MaliOptConfig.ensureLoaded();
+            if (!MaliOptConfig.masterOptimizationEnabled) {
+                return;
+            }
 
             if (MaliOptConfig.tileEntityLimitEnabled && !BtwWhitelist.isDistanceExemptTileEntity(tileEntity)) {
                 double maxDist = (double) MaliOptConfig.tileEntityRenderDistance;

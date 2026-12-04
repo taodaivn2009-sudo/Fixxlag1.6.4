@@ -21,7 +21,7 @@ public class BlockLeavesBaseMixin {
                                             CallbackInfoReturnable<Boolean> cir) {
         try {
             MaliOptConfig.ensureLoaded();
-            if (!MaliOptConfig.cullLeavesEnabled || !this.graphicsLevel || world == null) {
+            if (!MaliOptConfig.masterOptimizationEnabled || !MaliOptConfig.cullLeavesEnabled || !this.graphicsLevel || world == null) {
                 return;
             }
             int neighborId = world.getBlockId(x, y, z);

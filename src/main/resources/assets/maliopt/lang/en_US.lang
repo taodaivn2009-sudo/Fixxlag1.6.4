@@ -1,0 +1,142 @@
+# MaliOptBTW English Localization (MC 1.6.4 + BTW CE 3.1.1)
+
+# HUD & Buttons
+maliopt.hud.fps=FPS: %d
+maliopt.button.vanilla=Vanilla...
+maliopt.button.sodium_ui=MaliOpt UI...
+maliopt.button.undo=Undo
+maliopt.button.apply=Apply
+maliopt.button.done=Done
+maliopt.button.reset_action=Reset
+
+# Generic Values
+maliopt.value.on=ON
+maliopt.value.off=OFF
+maliopt.value.unlimited=Unlimited
+maliopt.value.blocks=%d blocks
+maliopt.value.ticks=%d ticks
+maliopt.value.percent=%d%%
+maliopt.value.chunks=%d
+
+# Vanilla Setting Values
+maliopt.value.render_dist.far=Far
+maliopt.value.render_dist.normal=Normal
+maliopt.value.render_dist.short=Short
+maliopt.value.render_dist.tiny=Tiny
+maliopt.value.gamma.min=Moody
+maliopt.value.gamma.max=Bright
+maliopt.value.fps.max=Max FPS
+maliopt.value.fps.balanced=Balanced
+maliopt.value.fps.powersaver=Power Saver
+maliopt.value.gui_scale.auto=Auto
+maliopt.value.gui_scale.small=Small
+maliopt.value.gui_scale.normal=Normal
+maliopt.value.gui_scale.large=Large
+maliopt.value.graphics.fancy=Fancy
+maliopt.value.graphics.fast=Fast
+maliopt.value.ao.off=OFF
+maliopt.value.ao.min=Minimum
+maliopt.value.ao.max=Maximum
+maliopt.value.particles.all=All
+maliopt.value.particles.decreased=Decreased
+maliopt.value.particles.minimal=Minimal
+
+# Tooltip & Impact
+maliopt.tooltip.impact=Performance Impact: %s
+maliopt.impact.low=Low
+maliopt.impact.medium=Medium
+maliopt.impact.high=High
+maliopt.impact.very_high=Very High
+maliopt.tooltip.requires_reload=Requires chunk reload when applied.
+maliopt.tooltip.pending_changes=Pending changes
+maliopt.tooltip.hint=Hover or tap an option to see details and performance impact.
+
+# Tabs
+maliopt.tab.general=General
+maliopt.tab.quality=Quality
+maliopt.tab.performance=Performance
+maliopt.tab.advanced=Advanced
+
+# Tab 1: General
+maliopt.option.render_distance.name=Render Distance
+maliopt.option.render_distance.desc=Controls how far terrain chunks are loaded and rendered. Lowering this dramatically reduces GPU load on Mali-G68.
+maliopt.option.brightness.name=Brightness
+maliopt.option.brightness.desc=Adjusts vanilla screen brightness within the standard 0-100% range, fully respecting BTW 3.1.1 Gloom lighting rules.
+maliopt.option.max_fps.name=Framerate Limit
+maliopt.option.max_fps.desc=Caps rendering speed to save battery or reduce thermal throttling on mobile devices.
+maliopt.option.vsync.name=VSync
+maliopt.option.vsync.desc=Synchronizes frame presentation with your display refresh rate to reduce tearing.
+maliopt.option.gui_scale.name=GUI Scale
+maliopt.option.gui_scale.desc=Changes the interface size. Applied cleanly without needing to reopen the menu.
+maliopt.option.view_bobbing.name=View Bobbing
+maliopt.option.view_bobbing.desc=Toggles subtle camera bobbing while walking.
+maliopt.option.fullscreen.name=Fullscreen
+maliopt.option.fullscreen.desc=Toggles fullscreen window mode when applied.
+
+# Tab 2: Quality
+maliopt.option.graphics.name=Graphics
+maliopt.option.graphics.desc=Switches between Fast and Fancy visual quality for leaves, water, and world details.
+maliopt.option.smooth_lighting.name=Smooth Lighting
+maliopt.option.smooth_lighting.desc=Controls ambient occlusion shading across block corners. Lowering speeds up chunk rebuilds.
+maliopt.option.clouds.name=Clouds
+maliopt.option.clouds.desc=Toggles sky cloud rendering. Moon phases and sky remain intact for BTW survival mechanics.
+maliopt.option.vanilla_particles.name=Vanilla Particles
+maliopt.option.vanilla_particles.desc=Controls Minecraft's built-in particle density setting (All, Decreased, Minimal).
+maliopt.option.cull_leaves.name=Cull Leaves
+maliopt.option.cull_leaves.desc=In Fancy graphics, hides interior leaf faces touching adjacent leaf blocks to slash overdraw on Mali-G68 while keeping outer foliage transparent.
+maliopt.option.entity_shadows.name=Entity Shadows
+maliopt.option.entity_shadows.desc=Toggles circular shadows rendered beneath entities. Turning this OFF removes extra GL4ES draw calls per mob.
+maliopt.option.smart_animations.name=Smart Animations
+maliopt.option.smart_animations.desc=Throttles animated texture atlas uploads (glTexSubImage2D) to prevent pipeline stalls on mobile Mali GPUs.
+maliopt.option.anim_water.name=Water Animation
+maliopt.option.anim_water.desc=Enables or freezes animated water textures (still, flowing, and water buckets).
+maliopt.option.anim_lava.name=Lava Animation
+maliopt.option.anim_lava.desc=Enables or freezes animated lava and BTW lava overlay textures.
+maliopt.option.anim_fire.name=Fire & Campfire Anim
+maliopt.option.anim_fire.desc=Enables or freezes fire, stoked fire, and BTW campfire flame/ember textures.
+maliopt.option.anim_portal.name=Nether Portal Anim
+maliopt.option.anim_portal.desc=Enables or freezes animated Nether portal swirl textures.
+maliopt.option.anim_clock_compass.name=Clock & Compass Anim
+maliopt.option.anim_clock_compass.desc=Enables or throttles atlas animation updates for clocks and compasses.
+maliopt.option.anim_other.name=Other Animations (BTW)
+maliopt.option.anim_other.desc=Enables or freezes other animated sprites such as powered BTW axles, millstones, and saw blades.
+
+# Tab 3: Performance
+maliopt.option.anim_interval.name=Animation Interval
+maliopt.option.anim_interval.desc=How many game ticks pass between each animated texture upload (1, 2, 3, 4, 5, 8, or 10). Recommended: 3 ticks for Mali-G68.
+maliopt.option.chunk_budget_enabled.name=Chunk Update Budget
+maliopt.option.chunk_budget_enabled.desc=Limits how many dirty chunks rebuild per frame, prioritizing chunks closest to you to stop stutter spikes near BTW machines.
+maliopt.option.chunk_update_budget.name=Max Chunks / Frame
+maliopt.option.chunk_update_budget.desc=Maximum WorldRenderer chunk rebuilds allowed per frame (1-8, or Unlimited). Recommended: 2 for smooth frame pacing.
+maliopt.option.entity_limit_enabled.name=Entity Distance Limit
+maliopt.option.entity_limit_enabled.desc=Skips rendering distant entities beyond the configured radius. Players, mounts, and BTW WindMills/WaterWheels/Platforms are always protected.
+maliopt.option.entity_render_distance.name=Entity Distance
+maliopt.option.entity_render_distance.desc=Maximum render distance for standard entities (16-128 blocks). Default: 48 blocks.
+maliopt.option.tile_entity_limit_enabled.name=TileEntity Dist Limit
+maliopt.option.tile_entity_limit_enabled.desc=Skips rendering distant TileEntities (chests, signs, blocks) beyond the configured distance. Beacons are always kept visible.
+maliopt.option.tile_entity_render_distance.name=TileEntity Distance
+maliopt.option.tile_entity_render_distance.desc=Maximum render distance for TileEntities (16-128 blocks). Default: 48 blocks.
+maliopt.option.entity_occlusion.name=Entity Occlusion
+maliopt.option.entity_occlusion.desc=Uses lightweight 9-point voxel DDA checks to skip rendering entities completely hidden behind solid blocks (>8 blocks away, BTW whitelist protected).
+maliopt.option.tile_entity_occlusion.name=TileEntity Occlusion
+maliopt.option.tile_entity_occlusion.desc=Skips rendering TileEntities fully hidden behind opaque walls (>8 blocks away; BTW mechanical TileEntities and Beacons are whitelisted).
+maliopt.option.occlusion_cache_ticks.name=Occlusion Cache TTL
+maliopt.option.occlusion_cache_ticks.desc=Number of ticks (2-4) to cache occlusion test results before rechecking. Automatically clears on camera movement or world change.
+maliopt.option.particle_limit_enabled.name=Particle Control
+maliopt.option.particle_limit_enabled.desc=Enables the global particle cap and selective particle category filters below.
+maliopt.option.max_particles.name=Max Active Particles
+maliopt.option.max_particles.desc=Hard cap on total simultaneous particles across all layers (50-2000). Default: 300.
+maliopt.option.disable_rain_particles.name=Disable Rain Splash
+maliopt.option.disable_rain_particles.desc=Prevents rain and water splash particles from spawning during storms.
+maliopt.option.disable_block_break_particles.name=Disable Block Break FX
+maliopt.option.disable_block_break_particles.desc=Prevents block digging and breaking debris particles from spawning.
+maliopt.option.disable_smoke_fire_particles.name=Disable Smoke & Flame FX
+maliopt.option.disable_smoke_fire_particles.desc=Prevents torch flame, smoke, cinder, and campfire smoke particles from spawning.
+
+# Tab 4: Advanced
+maliopt.option.show_fps_overlay.name=Compact FPS Overlay
+maliopt.option.show_fps_overlay.desc=Displays a minimal Sodium-style FPS counter in the top-left corner during gameplay (hidden when F3 debug screen or F1 HUD hide is active).
+maliopt.option.master_optimization.name=All Optimizations
+maliopt.option.master_optimization.desc=Emergency master kill-switch. Turn OFF to immediately bypass all 4 MaliOptBTW optimization modules and restore pure vanilla rendering behavior.
+maliopt.option.reset_defaults.name=Reset Mali-G68 Defaults
+maliopt.option.reset_defaults.desc=Loads the recommended Mali-G68/GL4ES preset into pending changes. Click Apply to save and activate.

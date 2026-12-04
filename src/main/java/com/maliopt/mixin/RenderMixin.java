@@ -16,7 +16,7 @@ public abstract class RenderMixin {
                                             float shadowAlpha, float partialTicks, CallbackInfo ci) {
         try {
             MaliOptConfig.ensureLoaded();
-            if (!MaliOptConfig.entityShadowsEnabled) {
+            if (MaliOptConfig.masterOptimizationEnabled && !MaliOptConfig.entityShadowsEnabled) {
                 ci.cancel();
             }
         } catch (Throwable t) {

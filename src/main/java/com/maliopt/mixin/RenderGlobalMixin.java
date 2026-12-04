@@ -40,7 +40,7 @@ public class RenderGlobalMixin {
                                               CallbackInfoReturnable<Boolean> cir) {
         try {
             MaliOptConfig.ensureLoaded();
-            if (!MaliOptConfig.chunkBudgetEnabled || MaliOptConfig.chunkUpdateBudget <= 0) {
+            if (!MaliOptConfig.masterOptimizationEnabled || !MaliOptConfig.chunkBudgetEnabled || MaliOptConfig.chunkUpdateBudget <= 0) {
                 return;
             }
             if (this.worldRenderersToUpdate == null || this.worldRenderersToUpdate.isEmpty()) {

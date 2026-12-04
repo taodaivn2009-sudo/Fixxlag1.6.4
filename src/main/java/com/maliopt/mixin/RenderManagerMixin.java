@@ -38,7 +38,7 @@ public class RenderManagerMixin {
                 return;
             }
             MaliOptConfig.ensureLoaded();
-            if (!MaliOptConfig.entityLimitEnabled && !MaliOptConfig.entityOcclusionEnabled) {
+            if (!MaliOptConfig.masterOptimizationEnabled || (!MaliOptConfig.entityLimitEnabled && !MaliOptConfig.entityOcclusionEnabled)) {
                 return;
             }
             if (BtwWhitelist.isProtectedEntity(entity)) {

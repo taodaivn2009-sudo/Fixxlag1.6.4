@@ -1,0 +1,142 @@
+# Bản dịch Tiếng Việt cho MaliOptBTW (MC 1.6.4 + BTW CE 3.1.1)
+
+# HUD & Các nút chính
+maliopt.hud.fps=FPS: %d
+maliopt.button.vanilla=Cài đặt gốc...
+maliopt.button.sodium_ui=Giao diện MaliOpt...
+maliopt.button.undo=Hoàn tác
+maliopt.button.apply=Áp dụng
+maliopt.button.done=Xong
+maliopt.button.reset_action=Đặt lại
+
+# Giá trị dùng chung
+maliopt.value.on=Bật
+maliopt.value.off=Tắt
+maliopt.value.unlimited=Không giới hạn
+maliopt.value.blocks=%d khối
+maliopt.value.ticks=%d tick
+maliopt.value.percent=%d%%
+maliopt.value.chunks=%d
+
+# Giá trị cài đặt gốc của game
+maliopt.value.render_dist.far=Xa
+maliopt.value.render_dist.normal=Bình thường
+maliopt.value.render_dist.short=Ngắn
+maliopt.value.render_dist.tiny=Rất ngắn
+maliopt.value.gamma.min=U ám
+maliopt.value.gamma.max=Sáng
+maliopt.value.fps.max=Tối đa
+maliopt.value.fps.balanced=Cân bằng
+maliopt.value.fps.powersaver=Tiết kiệm pin
+maliopt.value.gui_scale.auto=Tự động
+maliopt.value.gui_scale.small=Nhỏ
+maliopt.value.gui_scale.normal=Vừa
+maliopt.value.gui_scale.large=Lớn
+maliopt.value.graphics.fancy=Đẹp
+maliopt.value.graphics.fast=Nhanh
+maliopt.value.ao.off=Tắt
+maliopt.value.ao.min=Tối thiểu
+maliopt.value.ao.max=Tối đa
+maliopt.value.particles.all=Tất cả
+maliopt.value.particles.decreased=Giảm bớt
+maliopt.value.particles.minimal=Tối thiểu
+
+# Khung mô tả & Mức tác động
+maliopt.tooltip.impact=Tác động hiệu năng: %s
+maliopt.impact.low=Thấp
+maliopt.impact.medium=Trung bình
+maliopt.impact.high=Cao
+maliopt.impact.very_high=Rất cao
+maliopt.tooltip.requires_reload=Cần tải lại chunk khi áp dụng.
+maliopt.tooltip.pending_changes=Có thay đổi chưa lưu
+maliopt.tooltip.hint=Di chuột hoặc chạm vào một mục để xem mô tả và mức tác động hiệu năng.
+
+# Các Tab chính
+maliopt.tab.general=Chung
+maliopt.tab.quality=Chất lượng
+maliopt.tab.performance=Hiệu năng
+maliopt.tab.advanced=Nâng cao
+
+# Tab 1: Chung
+maliopt.option.render_distance.name=Tầm nhìn
+maliopt.option.render_distance.desc=Điều chỉnh khoảng cách nạp và vẽ địa hình. Giảm tầm nhìn giúp giảm mạnh tải GPU trên Mali-G68.
+maliopt.option.brightness.name=Độ sáng
+maliopt.option.brightness.desc=Chỉnh độ sáng hiển thị trong giới hạn chuẩn 0-100%, tôn trọng hoàn toàn cơ chế bóng tối Gloom của BTW 3.1.1.
+maliopt.option.max_fps.name=Giới hạn FPS
+maliopt.option.max_fps.desc=Giới hạn tốc độ khung hình để tiết kiệm pin và hạn chế nóng máy trên thiết bị di động.
+maliopt.option.vsync.name=Đồng bộ dọc (VSync)
+maliopt.option.vsync.desc=Đồng bộ khung hình với tần số quét màn hình giúp giảm hiện tượng xé hình.
+maliopt.option.gui_scale.name=Tỷ lệ giao diện
+maliopt.option.gui_scale.desc=Thay đổi kích thước chữ và nút bấm giao diện. Tự căn chỉnh ngay khi bấm Áp dụng.
+maliopt.option.view_bobbing.name=Đung đưa góc nhìn
+maliopt.option.view_bobbing.desc=Bật hoặc tắt hiệu ứng lắc nhẹ camera khi di chuyển.
+maliopt.option.fullscreen.name=Toàn màn hình
+maliopt.option.fullscreen.desc=Chuyển đổi chế độ hiển thị toàn màn hình khi bấm Áp dụng.
+
+# Tab 2: Chất lượng
+maliopt.option.graphics.name=Đồ họa
+maliopt.option.graphics.desc=Chuyển giữa chế độ Nhanh và Đẹp cho tán lá, mặt nước và chi tiết thế giới.
+maliopt.option.smooth_lighting.name=Ánh sáng mượt
+maliopt.option.smooth_lighting.desc=Điều chỉnh độ mịn bóng đổ tại góc khối. Giảm mức này giúp dựng lại chunk nhanh hơn.
+maliopt.option.clouds.name=Mây
+maliopt.option.clouds.desc=Bật hoặc tắt hiển thị mây trên trời. Mặt Trăng và bầu trời luôn giữ nguyên cho cơ chế sinh tồn BTW.
+maliopt.option.vanilla_particles.name=Hạt mặc định
+maliopt.option.vanilla_particles.desc=Chỉnh mật độ hiệu ứng hạt gốc của Minecraft (Tất cả, Giảm bớt, Tối thiểu).
+maliopt.option.cull_leaves.name=Cắt mặt khuất lá cây
+maliopt.option.cull_leaves.desc=Khi dùng đồ họa Đẹp, ẩn các mặt lá nằm áp sát nhau bên trong tán để giảm overdraw cho Mali-G68 mà vẫn giữ tán ngoài trong suốt.
+maliopt.option.entity_shadows.name=Đổ bóng thực thể
+maliopt.option.entity_shadows.desc=Bật hoặc tắt bóng tròn dưới chân sinh vật. Tắt đi sẽ giảm đáng kể draw call thừa qua GL4ES.
+maliopt.option.smart_animations.name=Animation thông minh
+maliopt.option.smart_animations.desc=Giãn nhịp cập nhật texture động (glTexSubImage2D) giúp tránh nghẽn đường ống đồ họa trên GPU Mali di động.
+maliopt.option.anim_water.name=Animation Nước
+maliopt.option.anim_water.desc=Bật hoặc dừng chuyển động bề mặt nước tĩnh, nước chảy và xô nước.
+maliopt.option.anim_lava.name=Animation Dung nham
+maliopt.option.anim_lava.desc=Bật hoặc dừng chuyển động dung nham và các lớp phủ dung nham của BTW.
+maliopt.option.anim_fire.name=Animation Lửa & Lửa trại
+maliopt.option.anim_fire.desc=Bật hoặc dừng chuyển động lửa thường, lửa thổi bễ và lửa trại/than hồng của BTW.
+maliopt.option.anim_portal.name=Animation Cổng Nether
+maliopt.option.anim_portal.desc=Bật hoặc dừng hiệu ứng xoáy động của khối cổng Nether.
+maliopt.option.anim_clock_compass.name=Đồng hồ & La bàn
+maliopt.option.anim_clock_compass.desc=Bật hoặc giãn nhịp cập nhật texture động của Đồng hồ và La bàn trong atlas.
+maliopt.option.anim_other.name=Animation khác (BTW)
+maliopt.option.anim_other.desc=Bật hoặc dừng các texture động khác như trục máy có điện, cối xay và lưỡi cưa của BTW.
+
+# Tab 3: Hiệu năng
+maliopt.option.anim_interval.name=Chu kỳ texture động
+maliopt.option.anim_interval.desc=Số tick giữa mỗi lần nạp khung hình texture động (1, 2, 3, 4, 5, 8 hoặc 10 tick). Khuyến nghị 3 tick cho Mali-G68.
+maliopt.option.chunk_budget_enabled.name=Ngân sách dựng Chunk
+maliopt.option.chunk_budget_enabled.desc=Giới hạn số chunk dựng lại mỗi khung hình và ưu tiên chunk gần người chơi để chống giật cục gần máy BTW.
+maliopt.option.chunk_update_budget.name=Số Chunk / khung hình
+maliopt.option.chunk_update_budget.desc=Số lượng WorldRenderer tối đa được dựng lại mỗi khung hình (1-8 hoặc Không giới hạn). Mặc định: 2.
+maliopt.option.entity_limit_enabled.name=Giới hạn tầm Thực thể
+maliopt.option.entity_limit_enabled.desc=Ẩn thực thể ở quá xa bán kính đã chọn. Người chơi, thú cưỡi và máy cơ học BTW (cối xay gió, guồng nước, sàn nâng) luôn được bảo vệ.
+maliopt.option.entity_render_distance.name=Khoảng cách Thực thể
+maliopt.option.entity_render_distance.desc=Khoảng cách hiển thị tối đa cho thực thể thường (16-128 khối). Mặc định: 48 khối.
+maliopt.option.tile_entity_limit_enabled.name=Giới hạn tầm TileEntity
+maliopt.option.tile_entity_limit_enabled.desc=Ẩn các TileEntity ở xa (rương, biển báo, khối đặc biệt). Đèn hiệu (Beacon) luôn được giữ hiển thị.
+maliopt.option.tile_entity_render_distance.name=Khoảng cách TileEntity
+maliopt.option.tile_entity_render_distance.desc=Khoảng cách hiển thị tối đa cho TileEntity (16-128 khối). Mặc định: 48 khối.
+maliopt.option.entity_occlusion.name=Cắt khuất Thực thể
+maliopt.option.entity_occlusion.desc=Dùng tia DDA 9 điểm siêu nhẹ để bỏ vẽ thực thể bị che kín sau tường đặc (xa hơn 8 khối, bảo vệ toàn bộ Whitelist BTW).
+maliopt.option.tile_entity_occlusion.name=Cắt khuất TileEntity
+maliopt.option.tile_entity_occlusion.desc=Bỏ vẽ TileEntity bị che kín hoàn toàn sau khối đặc (xa hơn 8 khối; các khối cơ học BTW và Beacon luôn được miễn trừ).
+maliopt.option.occlusion_cache_ticks.name=Thời gian lưu Cache
+maliopt.option.occlusion_cache_ticks.desc=Số tick (2-4) giữ kết quả kiểm tra che khuất trước khi quét lại. Tự xóa ngay khi di chuyển camera hoặc đổi thế giới.
+maliopt.option.particle_limit_enabled.name=Kiểm soát Hạt
+maliopt.option.particle_limit_enabled.desc=Bật giới hạn tổng số hạt hiển thị cùng lúc và các công tắc lọc hạt bên dưới.
+maliopt.option.max_particles.name=Tổng số hạt tối đa
+maliopt.option.max_particles.desc=Giới hạn cứng tổng số hạt tồn tại đồng thời trên mọi lớp (50-2000). Mặc định: 300.
+maliopt.option.disable_rain_particles.name=Tắt hạt mưa văng
+maliopt.option.disable_rain_particles.desc=Ngăn tạo hạt nước mưa bắn tóe trên mặt đất khi trời mưa bão.
+maliopt.option.disable_block_break_particles.name=Tắt hạt vỡ block
+maliopt.option.disable_block_break_particles.desc=Ngăn tạo mảnh vỡ bụi đá khi đào hoặc phá khối.
+maliopt.option.disable_smoke_fire_particles.name=Tắt hạt khói & lửa
+maliopt.option.disable_smoke_fire_particles.desc=Ngăn tạo hạt khói, tia lửa đuốc, tàn lửa và khói lửa trại của BTW.
+
+# Tab 4: Nâng cao
+maliopt.option.show_fps_overlay.name=Hiện FPS gọn góc màn hình
+maliopt.option.show_fps_overlay.desc=Hiển thị bộ đếm FPS gọn kiểu Sodium ở góc trên bên trái khi chơi (tự ẩn khi bật màn hình F3 hoặc tắt HUD F1).
+maliopt.option.master_optimization.name=Tất cả tối ưu (Công tắc tổng)
+maliopt.option.master_optimization.desc=Công tắc tắt khẩn cấp. Tắt mục này sẽ vô hiệu hóa ngay lập tức cả 4 module tối ưu để quay về dựng hình mặc định.
+maliopt.option.reset_defaults.name=Khôi phục mặc định Mali-G68
+maliopt.option.reset_defaults.desc=Nạp lại toàn bộ thông số tối ưu đề xuất cho Mali-G68/GL4ES vào bản nháp. Bấm Áp dụng để lưu và kích hoạt.

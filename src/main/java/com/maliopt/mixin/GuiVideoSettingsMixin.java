@@ -1,7 +1,9 @@
 package com.maliopt.mixin;
 
-import com.maliopt.gui.GuiMaliOptSettings;
+import com.maliopt.gui.GuiSodiumVideoSettings;
+import com.maliopt.util.LangHelper;
 import com.maliopt.util.MaliOptRuntime;
+import net.minecraft.src.GameSettings;
 import net.minecraft.src.GuiButton;
 import net.minecraft.src.GuiScreen;
 import net.minecraft.src.GuiVideoSettings;
@@ -20,31 +22,34 @@ public abstract class GuiVideoSettingsMixin extends GuiScreen {
     @Shadow
     private boolean is64bit;
 
+    @Shadow
+    private GuiScreen parentGuiScreen;
+
+    @Shadow
+    private GameSettings guiGameSettings;
+
     @SuppressWarnings("unchecked")
     @Inject(method = "initGui", at = @At("RETURN"))
-    private void maliopt$addSettingsButton(CallbackInfo ci) {
+    private void maliopt$addSodiumUiButton(CallbackInfo ci) {
         try {
             int offset = this.is64bit ? -8 : -21;
-            // In MC 1.6.4 + BTW CE 3.1.1, videoOptions has 15 items (indices 0..14).
-            // Index 15 (right column, row 7) is empty by default.
             int btnW = 150;
             int btnH = 20;
             int candX = this.width / 2 + 5;
             int candY = this.height / 7 + offset + 24 * 7;
 
             if (maliopt$overlapsExisting(candX, candY, btnW, btnH)) {
-                // Fallback next to the Done button (width/2 - 100 .. width/2 + 100)
-                btnW = 90;
+                btnW = 100;
                 candX = this.width / 2 + 106;
                 candY = this.height / 6 + 178;
                 if (candX + btnW > this.width - 4 || maliopt$overlapsExisting(candX, candY, btnW, btnH)) {
-                    // Final fallback: top-right corner
                     candX = this.width - btnW - 6;
                     candY = 6;
                 }
             }
 
-            this.buttonList.add(new GuiButton(MALIOPT_BUTTON_ID, candX, candY, btnW, btnH, "MaliOpt..."));
+            String label = LangHelper.translate("maliopt.button.sodium_ui");
+            this.buttonList.add(new GuiButton(MALIOPT_BUTTON_ID, candX, candY, btnW, btnH, label));
         } catch (Throwable t) {
             MaliOptRuntime.logOnceError("GuiVideoSettingsMixin.initGui", t);
         }
@@ -54,7 +59,8 @@ public abstract class GuiVideoSettingsMixin extends GuiScreen {
     private void maliopt$onActionPerformed(GuiButton button, CallbackInfo ci) {
         try {
             if (button != null && button.enabled && button.id == MALIOPT_BUTTON_ID) {
-                this.mc.displayGuiScreen(new GuiMaliOptSettings(this));
+                GuiSodiumVideoSettings.bypassCustomGui = false;
+                this.mc.displayGuiScreen(new GuiSodiumVideoSettings(this.parentGuiScreen, this.guiGameSettings));
                 ci.cancel();
             }
         } catch (Throwable t) {

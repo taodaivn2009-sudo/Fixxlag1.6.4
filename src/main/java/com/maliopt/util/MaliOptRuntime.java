@@ -6,6 +6,7 @@ import java.util.Set;
 
 public final class MaliOptRuntime {
     private static volatile int clientTick = 0;
+    private static volatile int currentFps = 0;
     private static final Set<String> LOGGED_ERRORS = Collections.synchronizedSet(new HashSet<String>());
 
     private MaliOptRuntime() {
@@ -13,6 +14,14 @@ public final class MaliOptRuntime {
 
     public static int getClientTick() {
         return clientTick;
+    }
+
+    public static int getCurrentFps() {
+        return currentFps;
+    }
+
+    public static void setCurrentFps(int fps) {
+        currentFps = fps;
     }
 
     public static void onClientTick() {
