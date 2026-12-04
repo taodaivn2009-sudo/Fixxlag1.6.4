@@ -1,0 +1,6 @@
+{
+  "name": "MaliOptBTW",
+  "description": "Client-side FPS optimization mod for Minecraft 1.6.4 + BTW CE 3.1.1 targeting ARM Mali-G68 via GL4ES.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}+BTW-${btw_version}",
+  "name": "${name}",
+  "description": "Client-side FPS optimization mod for Minecraft 1.6.4 + BTW CE 3.1.1 tuned for ARM Mali-G68 over GL4ES.",
+  "authors": [
+    "MaliOptBTW"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/${mod_id}/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.maliopt.MaliOptClientMod"
+    ]
+  },
+  "mixins": [
+    "${mod_id}.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.19",
+    "minecraft": "${minecraft_version}",
+    "btw": ">=3.1.0"
+  }
+}

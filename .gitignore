@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Gradle / Loom / BTW
+.gradle/
+build_BTW/
+custom_mappings/
+run/
+out/
+.idea/
+*.iml
